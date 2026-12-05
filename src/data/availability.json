@@ -1,8 +1,158 @@
 {
   "source": "espn",
-  "fetchedAt": "2026-12-04T19:20:08.149Z",
+  "fetchedAt": "2026-12-05T18:52:13.131Z",
   "nba": {
     "teams": {
+      "ATL": {
+        "teamGames": 22,
+        "window": 10,
+        "played": {
+          "onyeka okongwu": 10,
+          "jalen johnson": 10,
+          "nickeil alexanderwalker": 10,
+          "dyson daniels": 10,
+          "kingston flemings": 7,
+          "corey kispert": 9,
+          "zuby ejiofor": 9,
+          "jock landale": 2,
+          "luguentz dort": 10,
+          "aaron wiggins": 10,
+          "dorian finneysmith": 3,
+          "rayj dennis": 4,
+          "cj mccollum": 2
+        },
+        "streak": {
+          "onyeka okongwu": 0,
+          "jalen johnson": 0,
+          "nickeil alexanderwalker": 0,
+          "dyson daniels": 0,
+          "kingston flemings": 0,
+          "corey kispert": 0,
+          "zuby ejiofor": 0,
+          "jock landale": 0,
+          "luguentz dort": 0,
+          "aaron wiggins": 0,
+          "dorian finneysmith": 3,
+          "rayj dennis": 3,
+          "cj mccollum": 8
+        }
+      },
+      "PHI": {
+        "teamGames": 24,
+        "window": 10,
+        "played": {
+          "lebron james": 7,
+          "dominick barlow": 6,
+          "joel embiid": 6,
+          "tyrese maxey": 9,
+          "vj edgecombe": 10,
+          "jabari walker": 10,
+          "adem bona": 7,
+          "kentavious caldwellpope": 10,
+          "anfernee simons": 10,
+          "justin edwards": 5,
+          "tacko fall": 4,
+          "caleb love": 3,
+          "labaron philon jr": 7,
+          "rayan rupert": 2,
+          "jaylen brown": 3,
+          "dean wade": 3
+        },
+        "streak": {
+          "lebron james": 0,
+          "dominick barlow": 0,
+          "joel embiid": 0,
+          "tyrese maxey": 0,
+          "vj edgecombe": 0,
+          "jabari walker": 0,
+          "adem bona": 0,
+          "kentavious caldwellpope": 0,
+          "anfernee simons": 0,
+          "justin edwards": 1,
+          "tacko fall": 1,
+          "caleb love": 1,
+          "labaron philon jr": 1,
+          "rayan rupert": 1,
+          "jaylen brown": 5,
+          "dean wade": 5
+        }
+      },
+      "DAL": {
+        "teamGames": 22,
+        "window": 10,
+        "played": {
+          "daniel gafford": 10,
+          "pj washington": 8,
+          "cooper flagg": 10,
+          "zaccharie risacher": 10,
+          "kyrie irving": 8,
+          "naji marshall": 10,
+          "santi aldama": 9,
+          "morez johnson jr": 10,
+          "max christie": 8,
+          "walter clayton jr": 10,
+          "moussa cisse": 4,
+          "marcus sasser": 3,
+          "jett howard": 2,
+          "caleb martin": 7,
+          "tobi lawal": 1
+        },
+        "streak": {
+          "daniel gafford": 0,
+          "pj washington": 0,
+          "cooper flagg": 0,
+          "zaccharie risacher": 0,
+          "kyrie irving": 0,
+          "naji marshall": 0,
+          "santi aldama": 0,
+          "morez johnson jr": 0,
+          "max christie": 0,
+          "walter clayton jr": 0,
+          "moussa cisse": 2,
+          "marcus sasser": 2,
+          "jett howard": 2,
+          "caleb martin": 3,
+          "tobi lawal": 8
+        }
+      },
+      "SA": {
+        "teamGames": 24,
+        "window": 10,
+        "played": {
+          "victor wembanyama": 8,
+          "deaaron fox": 8,
+          "devin vassell": 10,
+          "stephon castle": 9,
+          "dylan harper": 5,
+          "keldon johnson": 10,
+          "julian champagnie": 10,
+          "carter bryant": 10,
+          "luke kornet": 10,
+          "harrison barnes": 9,
+          "jordan mclaughlin": 7,
+          "tarris reed jr": 4,
+          "jakobi gillespie": 3,
+          "david jones garcia": 2,
+          "maliq brown": 1
+        },
+        "streak": {
+          "victor wembanyama": 0,
+          "deaaron fox": 0,
+          "devin vassell": 0,
+          "stephon castle": 0,
+          "dylan harper": 0,
+          "keldon johnson": 0,
+          "julian champagnie": 0,
+          "carter bryant": 0,
+          "luke kornet": 0,
+          "harrison barnes": 1,
+          "jordan mclaughlin": 1,
+          "tarris reed jr": 2,
+          "jakobi gillespie": 2,
+          "david jones garcia": 6,
+          "maliq brown": 6
+        }
+      },
       "MIA": {
         "teamGames": 21,
         "window": 10,
@@ -311,46 +461,6 @@
           "jerami grant": 7
         }
       },
-      "PHI": {
-        "teamGames": 23,
-        "window": 10,
-        "played": {
-          "jabari walker": 10,
-          "adem bona": 6,
-          "kentavious caldwellpope": 10,
-          "tyrese maxey": 9,
-          "vj edgecombe": 10,
-          "justin edwards": 5,
-          "tacko fall": 5,
-          "anfernee simons": 10,
-          "caleb love": 3,
-          "labaron philon jr": 8,
-          "rayan rupert": 2,
-          "lebron james": 7,
-          "dominick barlow": 5,
-          "joel embiid": 5,
-          "jaylen brown": 4,
-          "dean wade": 4
-        },
-        "streak": {
-          "jabari walker": 0,
-          "adem bona": 0,
-          "kentavious caldwellpope": 0,
-          "tyrese maxey": 0,
-          "vj edgecombe": 0,
-          "justin edwards": 0,
-          "tacko fall": 0,
-          "anfernee simons": 0,
-          "caleb love": 0,
-          "labaron philon jr": 0,
-          "rayan rupert": 0,
-          "lebron james": 1,
-          "dominick barlow": 1,
-          "joel embiid": 1,
-          "jaylen brown": 4,
-          "dean wade": 4
-        }
-      },
       "DEN": {
         "teamGames": 20,
         "window": 10,
@@ -463,44 +573,6 @@
           "royce oneale": 2,
           "hannes steinbach": 2,
           "liam mcneeley": 4
-        }
-      },
-      "DAL": {
-        "teamGames": 21,
-        "window": 10,
-        "played": {
-          "daniel gafford": 10,
-          "pj washington": 8,
-          "cooper flagg": 10,
-          "zaccharie risacher": 10,
-          "kyrie irving": 8,
-          "naji marshall": 10,
-          "santi aldama": 9,
-          "morez johnson jr": 10,
-          "max christie": 8,
-          "walter clayton jr": 10,
-          "moussa cisse": 5,
-          "marcus sasser": 4,
-          "jett howard": 3,
-          "caleb martin": 8,
-          "tobi lawal": 2
-        },
-        "streak": {
-          "daniel gafford": 0,
-          "pj washington": 0,
-          "cooper flagg": 0,
-          "zaccharie risacher": 0,
-          "kyrie irving": 0,
-          "naji marshall": 0,
-          "santi aldama": 0,
-          "morez johnson jr": 0,
-          "max christie": 0,
-          "walter clayton jr": 0,
-          "moussa cisse": 1,
-          "marcus sasser": 1,
-          "jett howard": 1,
-          "caleb martin": 2,
-          "tobi lawal": 7
         }
       },
       "ORL": {
@@ -775,40 +847,6 @@
           "drake powell": 9
         }
       },
-      "ATL": {
-        "teamGames": 21,
-        "window": 10,
-        "played": {
-          "onyeka okongwu": 10,
-          "jalen johnson": 10,
-          "nickeil alexanderwalker": 10,
-          "dyson daniels": 10,
-          "kingston flemings": 7,
-          "corey kispert": 8,
-          "zuby ejiofor": 9,
-          "luguentz dort": 10,
-          "aaron wiggins": 10,
-          "dorian finneysmith": 3,
-          "rayj dennis": 4,
-          "cj mccollum": 3,
-          "jock landale": 2
-        },
-        "streak": {
-          "onyeka okongwu": 0,
-          "jalen johnson": 0,
-          "nickeil alexanderwalker": 0,
-          "dyson daniels": 0,
-          "kingston flemings": 0,
-          "corey kispert": 0,
-          "zuby ejiofor": 0,
-          "luguentz dort": 0,
-          "aaron wiggins": 0,
-          "dorian finneysmith": 2,
-          "rayj dennis": 2,
-          "cj mccollum": 7,
-          "jock landale": 8
-        }
-      },
       "IND": {
         "teamGames": 22,
         "window": 10,
@@ -845,44 +883,6 @@
           "tj mcconnell": 1,
           "jarace walker": 2,
           "kobe brown": 4
-        }
-      },
-      "SA": {
-        "teamGames": 23,
-        "window": 10,
-        "played": {
-          "julian champagnie": 10,
-          "victor wembanyama": 8,
-          "deaaron fox": 7,
-          "devin vassell": 10,
-          "dylan harper": 5,
-          "harrison barnes": 10,
-          "keldon johnson": 10,
-          "carter bryant": 10,
-          "luke kornet": 10,
-          "jordan mclaughlin": 8,
-          "stephon castle": 9,
-          "tarris reed jr": 4,
-          "jakobi gillespie": 3,
-          "david jones garcia": 2,
-          "maliq brown": 1
-        },
-        "streak": {
-          "julian champagnie": 0,
-          "victor wembanyama": 0,
-          "deaaron fox": 0,
-          "devin vassell": 0,
-          "dylan harper": 0,
-          "harrison barnes": 0,
-          "keldon johnson": 0,
-          "carter bryant": 0,
-          "luke kornet": 0,
-          "jordan mclaughlin": 0,
-          "stephon castle": 1,
-          "tarris reed jr": 1,
-          "jakobi gillespie": 1,
-          "david jones garcia": 5,
-          "maliq brown": 5
         }
       },
       "TOR": {
