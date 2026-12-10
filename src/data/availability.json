@@ -1,8 +1,160 @@
 {
   "source": "espn",
-  "fetchedAt": "2026-12-08T22:00:45.035Z",
+  "fetchedAt": "2026-12-10T01:02:43.599Z",
   "nba": {
     "teams": {
+      "ATL": {
+        "teamGames": 23,
+        "window": 10,
+        "played": {
+          "onyeka okongwu": 10,
+          "jalen johnson": 10,
+          "nickeil alexanderwalker": 10,
+          "dyson daniels": 10,
+          "kingston flemings": 7,
+          "corey kispert": 10,
+          "zuby ejiofor": 10,
+          "aaron wiggins": 10,
+          "jock landale": 1,
+          "luguentz dort": 9,
+          "dorian finneysmith": 3,
+          "rayj dennis": 4,
+          "cj mccollum": 1
+        },
+        "streak": {
+          "onyeka okongwu": 0,
+          "jalen johnson": 0,
+          "nickeil alexanderwalker": 0,
+          "dyson daniels": 0,
+          "kingston flemings": 0,
+          "corey kispert": 0,
+          "zuby ejiofor": 0,
+          "aaron wiggins": 0,
+          "jock landale": 1,
+          "luguentz dort": 1,
+          "dorian finneysmith": 4,
+          "rayj dennis": 4,
+          "cj mccollum": 9
+        }
+      },
+      "BOS": {
+        "teamGames": 24,
+        "window": 10,
+        "played": {
+          "paul george": 8,
+          "jayson tatum": 9,
+          "neemias queta": 10,
+          "derrick white": 9,
+          "jordan walsh": 8,
+          "sam hauser": 10,
+          "mitchell robinson": 5,
+          "payton pritchard": 10,
+          "baylor scheierman": 10,
+          "hugo gonzalez": 10,
+          "luka garza": 9,
+          "ron harper jr": 7,
+          "mike conley": 5,
+          "chris cenac jr": 5,
+          "devin carter": 1
+        },
+        "streak": {
+          "paul george": 0,
+          "jayson tatum": 0,
+          "neemias queta": 0,
+          "derrick white": 0,
+          "jordan walsh": 0,
+          "sam hauser": 0,
+          "mitchell robinson": 0,
+          "payton pritchard": 0,
+          "baylor scheierman": 0,
+          "hugo gonzalez": 0,
+          "luka garza": 1,
+          "ron harper jr": 1,
+          "mike conley": 2,
+          "chris cenac jr": 4,
+          "devin carter": 8
+        }
+      },
+      "MEM": {
+        "teamGames": 25,
+        "window": 10,
+        "played": {
+          "kris murray": 10,
+          "cedric coward": 10,
+          "jaylen wells": 10,
+          "zach edey": 7,
+          "cam spencer": 10,
+          "oliviermaxence prosper": 9,
+          "taylor hendricks": 10,
+          "isaiah stewart": 9,
+          "quinten post": 6,
+          "scotty pippen jr": 1,
+          "jahmai mashack": 8,
+          "javon small": 9,
+          "ty jerome": 8,
+          "lawson lovering": 5,
+          "karim lopez": 2,
+          "cameron boozer": 1,
+          "jerami grant": 1
+        },
+        "streak": {
+          "kris murray": 0,
+          "cedric coward": 0,
+          "jaylen wells": 0,
+          "zach edey": 0,
+          "cam spencer": 0,
+          "oliviermaxence prosper": 0,
+          "taylor hendricks": 0,
+          "isaiah stewart": 0,
+          "quinten post": 0,
+          "scotty pippen jr": 0,
+          "jahmai mashack": 0,
+          "javon small": 0,
+          "ty jerome": 1,
+          "lawson lovering": 1,
+          "karim lopez": 6,
+          "cameron boozer": 9,
+          "jerami grant": 9
+        }
+      },
+      "SA": {
+        "teamGames": 25,
+        "window": 10,
+        "played": {
+          "victor wembanyama": 8,
+          "deaaron fox": 8,
+          "devin vassell": 10,
+          "stephon castle": 9,
+          "dylan harper": 5,
+          "harrison barnes": 9,
+          "keldon johnson": 10,
+          "julian champagnie": 10,
+          "david jones garcia": 3,
+          "carter bryant": 10,
+          "tarris reed jr": 5,
+          "jordan mclaughlin": 8,
+          "luke kornet": 9,
+          "jakobi gillespie": 3,
+          "maliq brown": 1
+        },
+        "streak": {
+          "victor wembanyama": 0,
+          "deaaron fox": 0,
+          "devin vassell": 0,
+          "stephon castle": 0,
+          "dylan harper": 0,
+          "harrison barnes": 0,
+          "keldon johnson": 0,
+          "julian champagnie": 0,
+          "david jones garcia": 0,
+          "carter bryant": 0,
+          "tarris reed jr": 0,
+          "jordan mclaughlin": 0,
+          "luke kornet": 1,
+          "jakobi gillespie": 3,
+          "maliq brown": 7
+        }
+      },
       "IND": {
         "teamGames": 23,
         "window": 10,
@@ -883,44 +1035,6 @@
           "cade cunningham": 6
         }
       },
-      "BOS": {
-        "teamGames": 23,
-        "window": 10,
-        "played": {
-          "paul george": 8,
-          "jayson tatum": 9,
-          "neemias queta": 9,
-          "derrick white": 9,
-          "jordan walsh": 8,
-          "sam hauser": 10,
-          "luka garza": 10,
-          "mitchell robinson": 5,
-          "payton pritchard": 10,
-          "ron harper jr": 7,
-          "baylor scheierman": 10,
-          "hugo gonzalez": 10,
-          "mike conley": 5,
-          "chris cenac jr": 6,
-          "devin carter": 1
-        },
-        "streak": {
-          "paul george": 0,
-          "jayson tatum": 0,
-          "neemias queta": 0,
-          "derrick white": 0,
-          "jordan walsh": 0,
-          "sam hauser": 0,
-          "luka garza": 0,
-          "mitchell robinson": 0,
-          "payton pritchard": 0,
-          "ron harper jr": 0,
-          "baylor scheierman": 0,
-          "hugo gonzalez": 0,
-          "mike conley": 1,
-          "chris cenac jr": 3,
-          "devin carter": 7
-        }
-      },
       "POR": {
         "teamGames": 23,
         "window": 10,
@@ -957,80 +1071,6 @@
           "jrue holiday": 1,
           "damian lillard": 5,
           "yang hansen": 5
-        }
-      },
-      "MEM": {
-        "teamGames": 24,
-        "window": 10,
-        "played": {
-          "kris murray": 10,
-          "cedric coward": 10,
-          "jaylen wells": 10,
-          "zach edey": 7,
-          "ty jerome": 8,
-          "oliviermaxence prosper": 9,
-          "taylor hendricks": 10,
-          "isaiah stewart": 8,
-          "quinten post": 6,
-          "lawson lovering": 5,
-          "cam spencer": 10,
-          "jahmai mashack": 8,
-          "javon small": 9,
-          "karim lopez": 2,
-          "cameron boozer": 2,
-          "jerami grant": 2
-        },
-        "streak": {
-          "kris murray": 0,
-          "cedric coward": 0,
-          "jaylen wells": 0,
-          "zach edey": 0,
-          "ty jerome": 0,
-          "oliviermaxence prosper": 0,
-          "taylor hendricks": 0,
-          "isaiah stewart": 0,
-          "quinten post": 0,
-          "lawson lovering": 0,
-          "cam spencer": 0,
-          "jahmai mashack": 0,
-          "javon small": 0,
-          "karim lopez": 5,
-          "cameron boozer": 8,
-          "jerami grant": 8
-        }
-      },
-      "ATL": {
-        "teamGames": 22,
-        "window": 10,
-        "played": {
-          "onyeka okongwu": 10,
-          "jalen johnson": 10,
-          "nickeil alexanderwalker": 10,
-          "dyson daniels": 10,
-          "kingston flemings": 7,
-          "corey kispert": 9,
-          "zuby ejiofor": 9,
-          "jock landale": 2,
-          "luguentz dort": 10,
-          "aaron wiggins": 10,
-          "dorian finneysmith": 3,
-          "rayj dennis": 4,
-          "cj mccollum": 2
-        },
-        "streak": {
-          "onyeka okongwu": 0,
-          "jalen johnson": 0,
-          "nickeil alexanderwalker": 0,
-          "dyson daniels": 0,
-          "kingston flemings": 0,
-          "corey kispert": 0,
-          "zuby ejiofor": 0,
-          "jock landale": 0,
-          "luguentz dort": 0,
-          "aaron wiggins": 0,
-          "dorian finneysmith": 3,
-          "rayj dennis": 3,
-          "cj mccollum": 8
         }
       },
       "PHI": {
@@ -1109,44 +1149,6 @@
           "jett howard": 2,
           "caleb martin": 3,
           "tobi lawal": 8
-        }
-      },
-      "SA": {
-        "teamGames": 24,
-        "window": 10,
-        "played": {
-          "victor wembanyama": 8,
-          "deaaron fox": 8,
-          "devin vassell": 10,
-          "stephon castle": 9,
-          "dylan harper": 5,
-          "keldon johnson": 10,
-          "julian champagnie": 10,
-          "carter bryant": 10,
-          "luke kornet": 10,
-          "harrison barnes": 9,
-          "jordan mclaughlin": 7,
-          "tarris reed jr": 4,
-          "jakobi gillespie": 3,
-          "david jones garcia": 2,
-          "maliq brown": 1
-        },
-        "streak": {
-          "victor wembanyama": 0,
-          "deaaron fox": 0,
-          "devin vassell": 0,
-          "stephon castle": 0,
-          "dylan harper": 0,
-          "keldon johnson": 0,
-          "julian champagnie": 0,
-          "carter bryant": 0,
-          "luke kornet": 0,
-          "harrison barnes": 1,
-          "jordan mclaughlin": 1,
-          "tarris reed jr": 2,
-          "jakobi gillespie": 2,
-          "david jones garcia": 6,
-          "maliq brown": 6
         }
       }
     }
