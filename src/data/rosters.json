@@ -2,7 +2,7 @@
   "nba": {
     "source": "basketball-reference.com",
     "season": "2027",
-    "fetchedAt": "2026-12-10T00:31:37.898Z",
+    "fetchedAt": "2026-12-11T02:59:39.583Z",
     "teams": {
       "LAL": {
         "bbrCode": "LAL",
@@ -748,7 +748,7 @@
             "per": 1.7,
             "priorBpm": -8.4,
             "priorObpm": -5.3,
-            "priorDbpm": -3.2,
+            "priorDbpm": -3.1,
             "priorMp": 160,
             "priorSeasons": 1
           },
@@ -5758,7 +5758,7 @@
             "per": 20.3,
             "priorBpm": 4.88,
             "priorObpm": 4.35,
-            "priorDbpm": 0.51,
+            "priorDbpm": 0.53,
             "priorMp": 1747,
             "priorSeasons": 3
           },
@@ -5801,9 +5801,9 @@
             "obpm": 5.6,
             "dbpm": 0.6,
             "per": 21.1,
-            "priorBpm": 1.98,
+            "priorBpm": 1.89,
             "priorObpm": 2.65,
-            "priorDbpm": -0.67,
+            "priorDbpm": -0.76,
             "priorMp": 1966,
             "priorSeasons": 2
           },
@@ -6063,7 +6063,7 @@
             "per": 12.9,
             "priorBpm": -2.68,
             "priorObpm": -1.04,
-            "priorDbpm": -1.64,
+            "priorDbpm": -1.61,
             "priorMp": 6023,
             "priorSeasons": 3
           },
@@ -7539,7 +7539,7 @@
   "wnba": {
     "source": "basketball-reference.com",
     "season": "2026",
-    "fetchedAt": "2026-12-10T00:31:38.086Z",
+    "fetchedAt": "2026-12-11T02:59:39.785Z",
     "teams": {
       "TOR": {
         "bbrCode": "TOR",
