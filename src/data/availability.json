@@ -1,8 +1,86 @@
 {
   "source": "espn",
-  "fetchedAt": "2026-12-15T07:52:49.529Z",
+  "fetchedAt": "2026-12-16T04:49:33.885Z",
   "nba": {
     "teams": {
+      "CLE": {
+        "teamGames": 26,
+        "window": 10,
+        "played": {
+          "jarrett allen": 10,
+          "evan mobley": 3,
+          "james harden": 9,
+          "donovan mitchell": 10,
+          "sam merrill": 10,
+          "norchad omier": 5,
+          "peyton watson": 10,
+          "jaylon tyson": 8,
+          "tyrese proctor": 10,
+          "meleek thomas": 8,
+          "zack austin": 4,
+          "mario hezonja": 7,
+          "thomas bryant": 7,
+          "khalifa diop": 2,
+          "ernest udeh jr": 1,
+          "craig porter jr": 3
+        },
+        "streak": {
+          "jarrett allen": 0,
+          "evan mobley": 0,
+          "james harden": 0,
+          "donovan mitchell": 0,
+          "sam merrill": 0,
+          "norchad omier": 0,
+          "peyton watson": 0,
+          "jaylon tyson": 0,
+          "tyrese proctor": 0,
+          "meleek thomas": 0,
+          "zack austin": 1,
+          "mario hezonja": 2,
+          "thomas bryant": 3,
+          "khalifa diop": 3,
+          "ernest udeh jr": 3,
+          "craig porter jr": 3
+        }
+      },
+      "SA": {
+        "teamGames": 27,
+        "window": 10,
+        "played": {
+          "julian champagnie": 10,
+          "carter bryant": 10,
+          "victor wembanyama": 9,
+          "devin vassell": 10,
+          "stephon castle": 9,
+          "tobias harris": 2,
+          "harrison barnes": 9,
+          "tarris reed jr": 6,
+          "jordan mclaughlin": 8,
+          "jakobi gillespie": 4,
+          "luke kornet": 7,
+          "deaaron fox": 7,
+          "dylan harper": 6,
+          "keldon johnson": 7,
+          "david jones garcia": 1
+        },
+        "streak": {
+          "julian champagnie": 0,
+          "carter bryant": 0,
+          "victor wembanyama": 0,
+          "devin vassell": 0,
+          "stephon castle": 0,
+          "tobias harris": 0,
+          "harrison barnes": 0,
+          "tarris reed jr": 0,
+          "jordan mclaughlin": 0,
+          "jakobi gillespie": 0,
+          "luke kornet": 1,
+          "deaaron fox": 2,
+          "dylan harper": 2,
+          "keldon johnson": 3,
+          "david jones garcia": 3
+        }
+      },
       "CHA": {
         "teamGames": 24,
         "window": 10,
@@ -931,46 +1009,6 @@
           "kobe brown": 7
         }
       },
-      "SA": {
-        "teamGames": 26,
-        "window": 10,
-        "played": {
-          "harrison barnes": 9,
-          "julian champagnie": 10,
-          "victor wembanyama": 8,
-          "devin vassell": 10,
-          "stephon castle": 9,
-          "tobias harris": 1,
-          "carter bryant": 10,
-          "luke kornet": 8,
-          "tarris reed jr": 6,
-          "jordan mclaughlin": 8,
-          "jakobi gillespie": 4,
-          "deaaron fox": 7,
-          "dylan harper": 6,
-          "keldon johnson": 8,
-          "david jones garcia": 2,
-          "maliq brown": 1
-        },
-        "streak": {
-          "harrison barnes": 0,
-          "julian champagnie": 0,
-          "victor wembanyama": 0,
-          "devin vassell": 0,
-          "stephon castle": 0,
-          "tobias harris": 0,
-          "carter bryant": 0,
-          "luke kornet": 0,
-          "tarris reed jr": 0,
-          "jordan mclaughlin": 0,
-          "jakobi gillespie": 0,
-          "deaaron fox": 1,
-          "dylan harper": 1,
-          "keldon johnson": 2,
-          "david jones garcia": 2,
-          "maliq brown": 9
-        }
-      },
       "LAC": {
         "teamGames": 24,
         "window": 10,
@@ -1041,46 +1079,6 @@
           "emanuel sharp": 0,
           "keegan murray": 1,
           "alex karaban": 6
-        }
-      },
-      "CLE": {
-        "teamGames": 25,
-        "window": 10,
-        "played": {
-          "jarrett allen": 10,
-          "evan mobley": 2,
-          "james harden": 9,
-          "donovan mitchell": 10,
-          "meleek thomas": 8,
-          "norchad omier": 5,
-          "sam merrill": 10,
-          "peyton watson": 9,
-          "zack austin": 4,
-          "tyrese proctor": 10,
-          "mario hezonja": 8,
-          "jaylon tyson": 7,
-          "thomas bryant": 8,
-          "khalifa diop": 2,
-          "ernest udeh jr": 1,
-          "craig porter jr": 4
-        },
-        "streak": {
-          "jarrett allen": 0,
-          "evan mobley": 0,
-          "james harden": 0,
-          "donovan mitchell": 0,
-          "meleek thomas": 0,
-          "norchad omier": 0,
-          "sam merrill": 0,
-          "peyton watson": 0,
-          "zack austin": 0,
-          "tyrese proctor": 0,
-          "mario hezonja": 1,
-          "jaylon tyson": 1,
-          "thomas bryant": 2,
-          "khalifa diop": 2,
-          "ernest udeh jr": 2,
-          "craig porter jr": 2
         }
       },
       "DEN": {
