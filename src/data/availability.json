@@ -1,6 +1,6 @@
 {
   "source": "espn",
-  "fetchedAt": "2026-12-16T04:49:33.885Z",
+  "fetchedAt": "2026-12-16T20:00:25.755Z",
   "nba": {
     "teams": {
       "CLE": {
@@ -79,6 +79,86 @@
           "dylan harper": 2,
           "keldon johnson": 3,
           "david jones garcia": 3
+        }
+      },
+      "POR": {
+        "teamGames": 26,
+        "window": 10,
+        "played": {
+          "toumani camara": 10,
+          "deni avdija": 10,
+          "donovan clingan": 10,
+          "ja morant": 7,
+          "jayson kent": 8,
+          "john tonje": 5,
+          "robert williams iii": 7,
+          "micah potter": 9,
+          "branden carlson": 7,
+          "scoot henderson": 10,
+          "chris youngblood": 4,
+          "sidy cissoko": 10,
+          "jrue holiday": 6,
+          "damian lillard": 2,
+          "yang hansen": 2
+        },
+        "streak": {
+          "toumani camara": 0,
+          "deni avdija": 0,
+          "donovan clingan": 0,
+          "ja morant": 0,
+          "jayson kent": 0,
+          "john tonje": 0,
+          "robert williams iii": 0,
+          "micah potter": 0,
+          "branden carlson": 0,
+          "scoot henderson": 0,
+          "chris youngblood": 0,
+          "sidy cissoko": 0,
+          "jrue holiday": 4,
+          "damian lillard": 8,
+          "yang hansen": 8
+        }
+      },
+      "DEN": {
+        "teamGames": 24,
+        "window": 10,
+        "played": {
+          "aaron gordon": 9,
+          "cameron johnson": 10,
+          "nikola jokic": 10,
+          "jamal murray": 9,
+          "christian braun": 9,
+          "marvin bagley iii": 10,
+          "trevon brazile": 10,
+          "demar derozan": 9,
+          "julian strawther": 8,
+          "ryan nembhard": 8,
+          "alpha diallo": 5,
+          "zeke nnaji": 5,
+          "tyus jones": 5,
+          "daron holmes ii": 2,
+          "bryce hopkins": 1,
+          "cam whitmore": 1,
+          "spencer jones": 4
+        },
+        "streak": {
+          "aaron gordon": 0,
+          "cameron johnson": 0,
+          "nikola jokic": 0,
+          "jamal murray": 0,
+          "christian braun": 0,
+          "marvin bagley iii": 0,
+          "trevon brazile": 0,
+          "demar derozan": 0,
+          "julian strawther": 0,
+          "ryan nembhard": 0,
+          "alpha diallo": 1,
+          "zeke nnaji": 1,
+          "tyus jones": 1,
+          "daron holmes ii": 5,
+          "bryce hopkins": 5,
+          "cam whitmore": 5,
+          "spencer jones": 6
         }
       },
       "CHA": {
@@ -1079,86 +1159,6 @@
           "emanuel sharp": 0,
           "keegan murray": 1,
           "alex karaban": 6
-        }
-      },
-      "DEN": {
-        "teamGames": 23,
-        "window": 10,
-        "played": {
-          "aaron gordon": 9,
-          "cameron johnson": 10,
-          "nikola jokic": 10,
-          "jamal murray": 9,
-          "christian braun": 9,
-          "alpha diallo": 5,
-          "marvin bagley iii": 10,
-          "zeke nnaji": 5,
-          "trevon brazile": 10,
-          "demar derozan": 9,
-          "tyus jones": 6,
-          "julian strawther": 7,
-          "ryan nembhard": 7,
-          "daron holmes ii": 2,
-          "bryce hopkins": 1,
-          "cam whitmore": 1,
-          "spencer jones": 5
-        },
-        "streak": {
-          "aaron gordon": 0,
-          "cameron johnson": 0,
-          "nikola jokic": 0,
-          "jamal murray": 0,
-          "christian braun": 0,
-          "alpha diallo": 0,
-          "marvin bagley iii": 0,
-          "zeke nnaji": 0,
-          "trevon brazile": 0,
-          "demar derozan": 0,
-          "tyus jones": 0,
-          "julian strawther": 0,
-          "ryan nembhard": 0,
-          "daron holmes ii": 4,
-          "bryce hopkins": 4,
-          "cam whitmore": 4,
-          "spencer jones": 5
-        }
-      },
-      "POR": {
-        "teamGames": 25,
-        "window": 10,
-        "played": {
-          "toumani camara": 10,
-          "deni avdija": 10,
-          "donovan clingan": 10,
-          "ja morant": 6,
-          "jayson kent": 8,
-          "robert williams iii": 7,
-          "micah potter": 8,
-          "scoot henderson": 10,
-          "sidy cissoko": 10,
-          "john tonje": 4,
-          "branden carlson": 7,
-          "chris youngblood": 3,
-          "jrue holiday": 7,
-          "damian lillard": 3,
-          "yang hansen": 2
-        },
-        "streak": {
-          "toumani camara": 0,
-          "deni avdija": 0,
-          "donovan clingan": 0,
-          "ja morant": 0,
-          "jayson kent": 0,
-          "robert williams iii": 0,
-          "micah potter": 0,
-          "scoot henderson": 0,
-          "sidy cissoko": 0,
-          "john tonje": 1,
-          "branden carlson": 1,
-          "chris youngblood": 1,
-          "jrue holiday": 3,
-          "damian lillard": 7,
-          "yang hansen": 7
         }
       }
     }
